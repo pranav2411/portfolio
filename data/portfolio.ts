@@ -164,7 +164,7 @@ export const portfolioData = {
       ],
       metrics: "Instant Public URLs · Live Tooling",
       stack: ["Node.js", "Networking", "Reverse Proxy", "CLI"],
-      liveUrl: "https://tunnelsnap.pixorva.com/",
+      liveUrl: "https://tunnel-snap.vercel.app/",
     },
     {
       id: "ar-gesture",
