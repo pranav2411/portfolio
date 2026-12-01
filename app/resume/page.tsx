@@ -14,8 +14,10 @@ const featuredResumeProjectIds = [
   "aicall",
   "printflow",
   "geopothole",
+  "pixorva",
   "tunnelsnap",
   "ar-gesture",
+  "junkmail",
 ];
 
 export default function ResumePage() {
@@ -177,11 +179,11 @@ export default function ResumePage() {
             <h2 className="border-b border-border pb-0.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-foreground">
               Certifications &amp; Awards
             </h2>
-            <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[10.5px] leading-snug text-neutral-800">
-              {portfolioData.certifications.slice(0, 2).map((c) => (
+            <ul className="mt-1.5 list-disc space-y-0.5 pl-4 text-[10.5px] leading-snug text-neutral-800">
+              {portfolioData.certifications.map((c) => (
                 <li key={c}>{c}</li>
               ))}
-              {portfolioData.awards.slice(0, 2).map((a) => (
+              {portfolioData.awards.map((a) => (
                 <li key={a}>{a}</li>
               ))}
             </ul>
