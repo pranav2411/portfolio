@@ -39,12 +39,12 @@ export const portfolioData = {
   role: "Software Engineer",
   headline: "Building scalable backends, AI agents & full-stack systems.",
   summary:
-    "Software Engineer (B.Tech CSE-AI, 9.51 CGPA) placed at TCS and currently interning at AKFD Studio, where I built an ERP connected with live Tally. Experienced across Java/Spring Boot, Next.js/TypeScript, FastAPI, real-time WebSockets, and Gemini AI.",
+    "Software Engineer (B.Tech CSE-AI, 9.51 CGPA) currently interning at AKFD Studio, where I built an ERP connected with live Tally. Experienced across Java/Spring Boot, Next.js/TypeScript, FastAPI, real-time WebSockets, and Gemini AI.",
   location: "Jaipur, IN",
   timezone: "IST (UTC+5:30)",
   availability: {
     active: true,
-    label: "Intern @ AKFD Studio · Placed @ TCS",
+    label: "Intern @ AKFD Studio · Open to SDE Roles",
   },
   email: "pranavkh2411@gmail.com",
   phone: "+91-9413967929",
@@ -55,7 +55,7 @@ export const portfolioData = {
     { label: "Email", href: "mailto:pranavkh2411@gmail.com" },
   ],
   metrics: [
-    { label: "Placement", value: "TCS (Post-Session)" },
+    { label: "Focus", value: "Full-Stack & AI Systems" },
     { label: "Current", value: "Intern @ AKFD Studio" },
     { label: "Education", value: "B.Tech CSE-AI · 9.51" },
   ],
@@ -271,17 +271,6 @@ export const portfolioData = {
     },
   ] satisfies Project[],
   experience: [
-    {
-      role: "Incoming Software Engineer (Placed)",
-      company: "TCS (Tata Consultancy Services)",
-      period: "Joining Post-Session",
-      location: "India",
-      summary:
-        "Selected through campus placement; scheduled to join full-time upon completion of the current B.Tech academic session.",
-      highlights: [
-        "Cleared technical and HR assessments across DSA, OOP, DBMS, and core Java.",
-      ],
-    },
     {
       role: "Software Engineering Intern",
       company: "AKFD Studio",

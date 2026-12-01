@@ -114,7 +114,7 @@ export function HeroTelemetryCard() {
                 Next Up &amp; Stack
               </p>
               <p className="mt-0.5 font-medium text-foreground">
-                Joining TCS post-session · Shipping with Next.js, FastAPI, Gemini AI &amp; Java
+                Open to full-time SDE roles · Shipping with Next.js, FastAPI, Gemini AI &amp; Java
               </p>
             </div>
           </div>
