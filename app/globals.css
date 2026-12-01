@@ -39,3 +39,8 @@ body {
   background-image: radial-gradient(#d4d4d4 1px, transparent 1px);
   background-size: 24px 24px;
 }
+
+@page {
+  size: A4;
+  margin: 10mm;
+}

@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import { ArrowUpRight, Check, Command, Copy, Search, X } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 
 export function CommandMenu() {
+  const router = useRouter();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState(false);
@@ -27,6 +29,8 @@ export function CommandMenu() {
     setQuery("");
     if (href.startsWith("http")) {
       window.open(href, "_blank", "noreferrer");
+    } else if (href.startsWith("/")) {
+      router.push(href);
     } else {
       document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
     }
@@ -46,6 +50,7 @@ export function CommandMenu() {
     { label: "Go to Experience", hint: "#experience", onSelect: () => navigate("#experience") },
     { label: "Go to Technical Stack", hint: "#stack", onSelect: () => navigate("#stack") },
     { label: "Go to Contact", hint: "#contact", onSelect: () => navigate("#contact") },
+    { label: "Open Printable Resume", hint: "/resume", onSelect: () => navigate("/resume") },
     {
       label: copied ? "Copied email to clipboard" : `Copy email (${portfolioData.email})`,
       hint: "Action",

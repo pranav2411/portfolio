@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowDownRight } from "lucide-react";
 import { ContactSection } from "@/components/ContactSection";
 import { Header } from "@/components/Header";
@@ -43,6 +44,12 @@ export default function Home() {
                   >
                     Get in touch
                   </a>
+                  <Link
+                    href="/resume"
+                    className="inline-flex items-center gap-2 border border-border bg-background px-5 py-3 font-mono text-xs font-medium text-foreground transition-colors hover:border-foreground"
+                  >
+                    View Resume
+                  </Link>
                 </div>
               </div>
 
