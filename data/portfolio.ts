@@ -274,7 +274,7 @@ export const portfolioData = {
     {
       role: "Software Engineering Intern",
       company: "AKFD Studio",
-      period: "2026 — Present",
+      period: "Aug 2026 — Present",
       location: "Jaipur, India",
       summary:
         "Building internal enterprise software, most notably a custom ERP system connected with live Tally.",
